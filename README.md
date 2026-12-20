@@ -1,5 +1,16 @@
 # 📄 DocAssist AI — RAG Backend
 
+Watch the complete implementation of Retrieval-Augmented
+Generation (RAG) using Spring AI, Google Gemini,
+PostgreSQL pgvector and Angular.
+
+
+https://github.com/user-attachments/assets/2ddfa065-67c4-4d2a-894e-c44f4150fa72
+
+
+
+
+
 An AI-powered document assistant built using Java, Spring Boot, Spring AI, Google Gemini and PostgreSQL with pgvector.
 
 DocAssist AI allows users to upload PDF documents, ask natural language questions and receive context-aware answers based on the uploaded documents using Retrieval-Augmented Generation (RAG).
